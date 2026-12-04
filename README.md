@@ -166,6 +166,7 @@ A Nibe heat pump Modbus interface:
 ### Installation & Setup
 
 - **Home Assistant & ESPHome**: The module integrates seamlessly with these platforms.
+- [Video Guide: Auto Setup of AHC9000](https://youtu.be/Vi9oUB3S6kU)
 - [Video Guide: USB + WiFi Upload for AHC9000](https://youtu.be/jKOnhiWMCx8)
 
 ### Example Code
