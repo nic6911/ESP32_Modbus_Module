@@ -83,6 +83,9 @@ api:
     - service: nilan_reset_alarm
       then:
         - lambda: 'id(nilan).reset_alarm();'
+    - service: nilan_request_topology
+      then:
+        - lambda: 'id(nilan).request_topology();'
 
 wifi:
   ssid: !secret wifi_ssid
