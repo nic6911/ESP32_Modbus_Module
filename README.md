@@ -9,6 +9,7 @@ The ESP32 Modbus module is designed for integrating Modbus-enabled devices with 
 - **Wavin Sentio** (Floor heating)
 - **EM340** (Electricity meter with Modbus)
 - **NIBE F1255** (Heatpump)
+- **Growatt SPH / SPA** (Hybrid inverter)
 
 The module is flexible and can be adapted for other Modbus applications, although no promises are made for unsupported devices.
 
@@ -107,6 +108,24 @@ Component documentation and YAML options (currently on the testing branch):
 
 The older manual examples (`nilan602.yaml`, `Nilan_cts400.yaml`,
 `Nilan_example.yaml`) remain for legacy setups.
+
+## Growatt SPH / SPA automatic detection
+
+For Growatt SPH 3000-6000TL BL/BL-UP, SPH TL3 and compatible SPA units:
+
+**Wiring:** see the dedicated [Growatt connection guide](docs/growatt-connection-guide.md).
+The SPH port uses 485-1/485-2, pin 1 = B, pin 2 = GND, pin 5 = A, with
+the inverter RS485 setting on **VPP**. Power the module from USB-C.
+
+Configuration: **[growatt_sph_auto.yaml](esphome_example_code/rev2/growatt_sph_auto.yaml)**
+
+The firmware auto-detects the profile from the Growatt DTC, polls the
+legacy register blocks with the required ~1 s gap, and publishes
+topology/values/status for the companion integration. Install the
+**[Growatt Inverter integration](https://github.com/nic6911/ha-growatt-inverter)**.
+
+Component documentation:
+**[auto_growatt setup](https://github.com/heinekmadsen/esphome_components/blob/main/components/auto_growatt/README.md)**
 
 ## Connecting the Module
 

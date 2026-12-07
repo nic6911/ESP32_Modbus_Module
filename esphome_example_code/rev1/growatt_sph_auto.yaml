@@ -1,0 +1,121 @@
+# Growatt SPH / SPA - automatic profile detection
+# ESP32 Modbus Module Rev1 (RS-485 direction pin GPIO10)
+#
+# Firmware docs:
+# https://github.com/heinekmadsen/esphome_components/blob/main/components/auto_growatt/README.md
+# Integration:
+# https://github.com/nic6911/ha-growatt-inverter
+# Wiring:
+# https://github.com/nic6911/ESP32_Modbus_Module/blob/main/docs/growatt-connection-guide.md
+
+esphome:
+  name: growatt-inverter
+  friendly_name: Growatt Inverter
+
+esp32:
+  board: esp32-c3-devkitm-1
+  framework:
+    type: arduino
+
+logger:
+  baud_rate: 0
+  level: INFO
+
+external_components:
+  - source:
+      type: git
+      url: https://github.com/heinekmadsen/esphome_components
+      path: components
+    components: [auto_growatt]
+    refresh: 0s
+
+uart:
+  id: modbus_uart
+  tx_pin: GPIO21
+  rx_pin: GPIO20
+  baud_rate: 9600
+  stop_bits: 1
+  parity: NONE
+  flow_control_pin: GPIO10
+
+auto_growatt:
+  id: growatt
+  uart_id: modbus_uart
+  address: 1
+  profile: auto
+  update_interval: 30s
+  receive_timeout: 1000ms
+  inter_frame_delay: 1000000
+
+text_sensor:
+  - platform: auto_growatt
+    auto_growatt_id: growatt
+    type: topology
+    name: "Growatt Topology"
+  - platform: auto_growatt
+    auto_growatt_id: growatt
+    type: values
+    name: "Growatt Values"
+  - platform: auto_growatt
+    auto_growatt_id: growatt
+    type: status
+    name: "Growatt Status"
+
+button:
+  - platform: auto_growatt
+    auto_growatt_id: growatt
+    action: commission
+    name: "Growatt Commission"
+  - platform: auto_growatt
+    auto_growatt_id: growatt
+    action: request_topology
+    name: "Growatt Request Topology"
+  - platform: auto_growatt
+    auto_growatt_id: growatt
+    action: dump_registers
+    name: "Growatt Dump Registers"
+
+api:
+  services:
+    - service: growatt_commission
+      then:
+        - lambda: 'id(growatt).commission();'
+    - service: growatt_request_topology
+      then:
+        - lambda: 'id(growatt).request_topology();'
+    - service: growatt_dump_registers
+      then:
+        - lambda: 'id(growatt).dump_registers();'
+    - service: growatt_write_point
+      variables:
+        key: string
+        value: float
+      then:
+        - lambda: |-
+            std::string err;
+            if (!id(growatt).write_point(key, value, &err))
+              ESP_LOGW("growatt", "write_point failed: %s", err.c_str());
+    - service: growatt_write_window
+      variables:
+        key: string
+        start: int
+        stop: int
+        enable: int
+      then:
+        - lambda: |-
+            std::string err;
+            if (!id(growatt).write_window(key, start, stop, enable, &err))
+              ESP_LOGW("growatt", "write_window failed: %s", err.c_str());
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: "Growatt Fallback Hotspot"
+
+captive_portal:
+
+ota:
+  - platform: esphome
+
+safe_mode:
