@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="680" fill="#ffffff"/>
+  <text x="40" y="52" font-size="30" font-weight="bold" fill="#1a1a1a">ESP32 Modbus module - RJ45 pinout (Rev2)</text>
+  <text x="40" y="84" font-size="18" fill="#b00020" font-weight="bold">This is a Wavin pinout, not a normal Ethernet pinout.</text>
+
+  <rect x="80" y="130" width="190" height="470" rx="12" fill="#eef3f7" stroke="#7a8a99" stroke-width="2"/>
+  <text x="175" y="160" text-anchor="middle" font-size="17" fill="#52616b">RJ45 socket</text>
+
+  <text x="55" y="213" font-size="19" font-weight="bold" fill="#1a1a1a">1</text>
+  <rect x="105" y="192" width="130" height="30" rx="4" fill="#f5c46b" stroke="#b98a2e"/>
+  <text x="240" y="213" font-size="19" font-weight="bold" fill="#1a1a1a">GND</text>
+  <text x="430" y="213" font-size="17" fill="#52616b">orange/white</text>
+
+  <text x="55" y="271" font-size="19" font-weight="bold" fill="#1a1a1a">2</text>
+  <rect x="105" y="250" width="130" height="30" rx="4" fill="#f5a623" stroke="#b97a10"/>
+  <text x="240" y="271" font-size="19" font-weight="bold" fill="#1a1a1a">GND</text>
+  <text x="430" y="271" font-size="17" fill="#52616b">orange</text>
+
+  <text x="55" y="329" font-size="19" font-weight="bold" fill="#1a1a1a">3</text>
+  <rect x="105" y="308" width="130" height="30" rx="4" fill="#a5d6a7" stroke="#4b8b4f"/>
+  <text x="240" y="329" font-size="19" font-weight="bold" fill="#1a1a1a">B</text>
+  <text x="430" y="329" font-size="17" fill="#52616b">green/white</text>
+
+  <text x="55" y="387" font-size="19" fill="#8a8a8a">4</text>
+  <rect x="105" y="366" width="130" height="30" rx="4" fill="#e0e0e0" stroke="#bdbdbd"/>
+  <text x="240" y="387" font-size="17" fill="#8a8a8a">not used</text>
+  <text x="430" y="387" font-size="17" fill="#8a8a8a">blue</text>
+
+  <text x="55" y="445" font-size="19" fill="#8a8a8a">5</text>
+  <rect x="105" y="424" width="130" height="30" rx="4" fill="#e0e0e0" stroke="#bdbdbd"/>
+  <text x="240" y="445" font-size="17" fill="#8a8a8a">not used</text>
+  <text x="430" y="445" font-size="17" fill="#8a8a8a">blue/white</text>
+
+  <text x="55" y="503" font-size="19" font-weight="bold" fill="#1a1a1a">6</text>
+  <rect x="105" y="482" width="130" height="30" rx="4" fill="#4caf50" stroke="#2e7d32"/>
+  <text x="240" y="503" font-size="19" font-weight="bold" fill="#1a1a1a">A</text>
+  <text x="430" y="503" font-size="17" fill="#52616b">green</text>
+
+  <text x="55" y="561" font-size="19" fill="#8a8a8a">7</text>
+  <rect x="105" y="540" width="130" height="30" rx="4" fill="#e0e0e0" stroke="#bdbdbd"/>
+  <text x="240" y="561" font-size="17" fill="#8a8a8a">+12 V</text>
+  <text x="430" y="561" font-size="17" fill="#8a8a8a">brown/white</text>
+
+  <text x="55" y="619" font-size="19" fill="#8a8a8a">8</text>
+  <rect x="105" y="598" width="130" height="30" rx="4" fill="#e0e0e0" stroke="#bdbdbd"/>
+  <text x="240" y="619" font-size="17" fill="#8a8a8a">+12 V</text>
+  <text x="430" y="619" font-size="17" fill="#8a8a8a">brown</text>
+
+  <rect x="600" y="180" width="250" height="250" rx="12" fill="#f2f7fb" stroke="#0085CA" stroke-width="2"/>
+  <text x="625" y="214" font-size="19" font-weight="bold" fill="#005b8f">For Growatt</text>
+  <text x="625" y="248" font-size="16" fill="#20313b">Use only:</text>
+  <text x="625" y="280" font-size="17" fill="#1b5e20">Pin 3 = B</text>
+  <text x="625" y="310" font-size="17" fill="#1b5e20">Pin 6 = A</text>
+  <text x="625" y="340" font-size="17" fill="#b97a10">Pin 1/2 = GND</text>
+  <text x="625" y="380" font-size="15" fill="#52616b">Power with USB-C.</text>
+  <text x="625" y="406" font-size="15" fill="#52616b">Do not use pins 7/8.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1100" height="640" fill="#ffffff"/>
+  <text x="40" y="52" font-size="32" font-weight="bold" fill="#1a1a1a">Growatt quick-reference card</text>
+  <text x="40" y="84" font-size="18" fill="#52616b">Rev2 module - RS485 - SPH / SPA and SPH TL3</text>
+
+  <rect x="30" y="110" width="1040" height="48" rx="6" fill="#005b8f"/>
+  <text x="50" y="141" font-size="15" font-weight="bold" fill="#ffffff">Inverter</text>
+  <text x="280" y="141" font-size="15" font-weight="bold" fill="#ffffff">Port</text>
+  <text x="440" y="141" font-size="15" font-weight="bold" fill="#ffffff">Growatt pins</text>
+  <text x="650" y="141" font-size="15" font-weight="bold" fill="#ffffff">Inverter setting</text>
+  <text x="900" y="141" font-size="15" font-weight="bold" fill="#ffffff">Module power</text>
+
+  <rect x="30" y="158" width="1040" height="62" fill="#f4f8fb"/>
+  <text x="50" y="195" font-size="16" font-weight="bold" fill="#1a1a1a">SPH 3-6 kW</text>
+  <text x="280" y="195" font-size="16" fill="#1a1a1a">485-1 / 485-2</text>
+  <text x="440" y="195" font-size="16" fill="#1a1a1a">1 B, 2 GND, 5 A</text>
+  <text x="650" y="195" font-size="16" fill="#1a1a1a">VPP, address 1</text>
+  <text x="900" y="195" font-size="16" font-weight="bold" fill="#005b8f">USB-C</text>
+
+  <rect x="30" y="220" width="1040" height="62" fill="#ffffff"/>
+  <text x="50" y="257" font-size="16" font-weight="bold" fill="#1a1a1a">SPH TL3</text>
+  <text x="280" y="257" font-size="16" fill="#1a1a1a">485-1 / 485-2</text>
+  <text x="440" y="257" font-size="16" fill="#1a1a1a">1 B, 2 GND, 5 A</text>
+  <text x="650" y="257" font-size="16" fill="#1a1a1a">VPP, address 1</text>
+  <text x="900" y="257" font-size="16" font-weight="bold" fill="#005b8f">USB-C</text>
+
+  <rect x="30" y="282" width="1040" height="62" fill="#f4f8fb"/>
+  <text x="50" y="319" font-size="16" font-weight="bold" fill="#1a1a1a">SPA 3-6 / SPA TL3</text>
+  <text x="280" y="319" font-size="16" fill="#1a1a1a">485-1 / 485-2</text>
+  <text x="440" y="319" font-size="16" fill="#1a1a1a">1 B, 2 GND, 5 A</text>
+  <text x="650" y="319" font-size="16" fill="#1a1a1a">VPP, address 1</text>
+  <text x="900" y="319" font-size="16" font-weight="bold" fill="#005b8f">USB-C</text>
+
+  <rect x="30" y="344" width="1040" height="62" fill="#fff8e1"/>
+  <text x="50" y="381" font-size="16" font-weight="bold" fill="#7a5b00">MIN / MOD / MID</text>
+  <text x="280" y="381" font-size="16" fill="#6b5600">SYS COM / RS485</text>
+  <text x="440" y="381" font-size="16" fill="#6b5600">3 A, 4 B (verify GND)</text>
+  <text x="650" y="381" font-size="16" fill="#6b5600">Different map</text>
+  <text x="900" y="381" font-size="16" font-weight="bold" fill="#8a4b08">USB-C</text>
+
+  <rect x="30" y="406" width="1040" height="62" fill="#ffebee"/>
+  <text x="50" y="443" font-size="16" font-weight="bold" fill="#b00020">SPF off-grid</text>
+  <text x="280" y="443" font-size="16" fill="#7a1c1c">USB / RS232</text>
+  <text x="440" y="443" font-size="16" fill="#7a1c1c">not RS485</text>
+  <text x="650" y="443" font-size="16" fill="#7a1c1c">Not supported</text>
+  <text x="900" y="443" font-size="16" font-weight="bold" fill="#b00020">Stop</text>
+
+  <rect x="30" y="496" width="510" height="116" rx="10" fill="#eef3f7" stroke="#7a8a99" stroke-width="2"/>
+  <text x="54" y="528" font-size="19" font-weight="bold" fill="#005b8f">Module RJ45</text>
+  <text x="54" y="556" font-size="16" fill="#20313b">Pin 1/2 = GND, pin 3 = B, pin 6 = A</text>
+  <text x="54" y="580" font-size="16" fill="#20313b">Pins 4/5 unused, pins 7/8 +12 V (not used)</text>
+  <text x="54" y="604" font-size="16" fill="#20313b">Onboard 120 ohm termination</text>
+
+  <rect x="560" y="496" width="510" height="116" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="584" y="528" font-size="19" font-weight="bold" fill="#1b5e20">Cable</text>
+  <text x="584" y="556" font-size="16" fill="#2e5d2e">Growatt 1 B -> module 3 B</text>
+  <text x="584" y="580" font-size="16" fill="#2e5d2e">Growatt 5 A -> module 6 A</text>
+  <text x="584" y="604" font-size="16" fill="#2e5d2e">Growatt 2 GND -> module 1/2 GND</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#52616b"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="780" fill="#ffffff"/>
+  <text x="40" y="52" font-size="32" font-weight="bold" fill="#1a1a1a">Which Growatt connection do you have?</text>
+  <text x="40" y="84" font-size="19" fill="#52616b">Find the RS485 port on the inverter, then follow the matching recipe.</text>
+
+  <rect x="330" y="110" width="440" height="70" rx="12" fill="#e8f3fb" stroke="#0085CA" stroke-width="2"/>
+  <text x="550" y="153" text-anchor="middle" font-size="21" font-weight="bold" fill="#005b8f">Look at the inverter communication ports</text>
+
+  <!-- SPH -->
+  <path d="M 400 180 C 300 210, 170 220, 170 270" fill="none" stroke="#52616b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="30" y="280" width="280" height="60" rx="10" fill="#f4f6f8" stroke="#7a8a99" stroke-width="2"/>
+  <text x="170" y="316" text-anchor="middle" font-size="19" font-weight="bold" fill="#1a1a1a">RS485-1 / RS485-2</text>
+  <path d="M 170 340 L 170 390" fill="none" stroke="#52616b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="30" y="395" width="280" height="120" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="170" y="425" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b5e20">SPH 3-6 kW / SPH TL3</text>
+  <text x="170" y="450" text-anchor="middle" font-size="15" fill="#2e5d2e">Pin 1 = B, pin 2 = GND, pin 5 = A</text>
+  <text x="170" y="474" text-anchor="middle" font-size="15" fill="#2e5d2e">Set RS485 to VPP</text>
+  <text x="170" y="498" text-anchor="middle" font-size="15" fill="#2e5d2e">USB-C power</text>
+
+  <!-- MIN/MOD/MID -->
+  <path d="M 550 180 C 550 220, 550 240, 550 280" fill="none" stroke="#52616b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="410" y="280" width="280" height="60" rx="10" fill="#f4f6f8" stroke="#7a8a99" stroke-width="2"/>
+  <text x="550" y="316" text-anchor="middle" font-size="19" font-weight="bold" fill="#1a1a1a">SYS COM / RS485</text>
+  <path d="M 550 340 L 550 390" fill="none" stroke="#52616b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="410" y="395" width="280" height="120" rx="10" fill="#fff8e1" stroke="#b28704" stroke-width="2"/>
+  <text x="550" y="425" text-anchor="middle" font-size="18" font-weight="bold" fill="#7a5b00">MIN / MOD / MID</text>
+  <text x="550" y="450" text-anchor="middle" font-size="15" fill="#6b5600">Pin 3 = A, pin 4 = B (verify GND)</text>
+  <text x="550" y="474" text-anchor="middle" font-size="15" fill="#6b5600">Different register map</text>
+  <text x="550" y="498" text-anchor="middle" font-size="15" fill="#6b5600">Confirm the model manual</text>
+
+  <!-- SPF -->
+  <path d="M 700 180 C 800 210, 930 220, 930 270" fill="none" stroke="#52616b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="790" y="280" width="280" height="60" rx="10" fill="#f4f6f8" stroke="#7a8a99" stroke-width="2"/>
+  <text x="930" y="316" text-anchor="middle" font-size="19" font-weight="bold" fill="#1a1a1a">USB / RS232</text>
+  <path d="M 930 340 L 930 390" fill="none" stroke="#52616b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="790" y="395" width="280" height="120" rx="10" fill="#ffebee" stroke="#c62828" stroke-width="2"/>
+  <text x="930" y="425" text-anchor="middle" font-size="18" font-weight="bold" fill="#b00020">SPF off-grid</text>
+  <text x="930" y="450" text-anchor="middle" font-size="15" fill="#7a1c1c">Not supported by this module</text>
+  <text x="930" y="474" text-anchor="middle" font-size="15" fill="#7a1c1c">Uses USB/RS232, not RS485</text>
+  <text x="930" y="498" text-anchor="middle" font-size="15" fill="#7a1c1c">Stop here</text>
+
+  <!-- notes -->
+  <rect x="30" y="570" width="1040" height="78" rx="10" fill="#f2f7fb" stroke="#0085CA" stroke-width="2"/>
+  <text x="54" y="601" font-size="18" font-weight="bold" fill="#005b8f">The module is a Modbus master.</text>
+  <text x="54" y="628" font-size="16" fill="#20313b">Do not connect it to a bus with another master. Use USB-C power; the Growatt RS485 port does not power the module.</text>
+
+  <rect x="30" y="668" width="1040" height="70" rx="10" fill="#fff4f4" stroke="#d32f2f" stroke-width="2"/>
+  <text x="54" y="696" font-size="18" font-weight="bold" fill="#b00020">Do not use the METER/CT port, and do not guess an unknown port.</text>
+  <text x="54" y="722" font-size="16" fill="#5c1b1b">Check the inverter manual or ask the installer. Take a photo before changing any wiring.</text>
+</svg>
