@@ -2,6 +2,7 @@
   <rect width="1100" height="760" fill="#ffffff"/>
   <text x="40" y="52" font-size="32" font-weight="bold" fill="#1a1a1a">CTS602 terminal block / CN7 → module RJ45</text>
   <text x="40" y="84" font-size="19" fill="#52616b">Commercial units and direct-to-CN7 connections use the same pins as the 6-pin plug.</text>
+  <text x="40" y="110" font-size="16" font-weight="bold" fill="#b00020">Pin numbers rule on the Nilan side. Wire colours shown are T568B at the module plug only.</text>
 
   <!-- module plug -->
   <rect x="80" y="130" width="180" height="500" rx="12" fill="#eef3f7" stroke="#7a8a99" stroke-width="2"/>
@@ -69,7 +70,7 @@
   <circle cx="808" cy="532" r="10" fill="#b0bec5" stroke="#607d8b"/>
   <text x="832" y="538" font-size="17" font-weight="bold" fill="#1a1a1a">6  GND</text>
 
-  <text x="40" y="670" font-size="17" fill="#20313b">T568B wire colours: A = green, B = green/white, GND = orange/white + orange, +12 V = brown/white + brown.</text>
+  <text x="40" y="670" font-size="17" fill="#20313b">Colours at the module plug (T568B): A = green, B = green/white, GND = orange/white + orange, +12 V = brown/white + brown.</text>
   <text x="40" y="698" font-size="17" fill="#20313b">Power: Nilan pin 1 (+12 V) → module pins 7/8 is recommended. For USB-C, leave the brown pair disconnected but keep GND.</text>
   <text x="40" y="726" font-size="15" fill="#b00020">Opening the unit exposes 230 VAC. Use a Nilan technician if you are not qualified.</text>
 </svg>

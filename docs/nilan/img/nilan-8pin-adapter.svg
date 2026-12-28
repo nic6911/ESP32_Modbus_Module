@@ -2,6 +2,7 @@
   <rect width="1100" height="820" fill="#ffffff"/>
   <text x="40" y="52" font-size="32" font-weight="bold" fill="#1a1a1a">CTS602 8-pin plug → module RJ45</text>
   <text x="40" y="84" font-size="19" fill="#52616b">Cut one RJ45 plug off a T568B patch cable. Keep the other plug in the module. Add the free wires to the Nilan 8-pin plug.</text>
+  <text x="40" y="110" font-size="16" font-weight="bold" fill="#b00020">Pin numbers rule on the Nilan side. Wire colours shown are T568B at the module plug only.</text>
 
   <!-- module plug -->
   <rect x="80" y="130" width="180" height="500" rx="12" fill="#eef3f7" stroke="#7a8a99" stroke-width="2"/>
@@ -57,7 +58,7 @@
   <rect x="810" y="150" width="240" height="540" rx="12" fill="#fff8ef" stroke="#d7a86e" stroke-width="2"/>
   <text x="930" y="182" text-anchor="middle" font-size="19" font-weight="bold" fill="#8a4b08">Nilan 8-pin plug</text>
 
-  <rect x="832" y="194" width="196" height="32" rx="4" fill="#f5c46b" stroke="#b98a2e"/>
+  <rect x="832" y="194" width="196" height="32" rx="4" fill="#ffffff" stroke="#5c6b73" stroke-width="2"/>
   <text x="846" y="216" font-size="15" font-weight="bold" fill="#1a1a1a">1  GND</text>
 
   <rect x="832" y="254" width="196" height="32" rx="4" fill="#e0e0e0" stroke="#bdbdbd"/>
@@ -72,16 +73,16 @@
   <rect x="832" y="434" width="196" height="32" rx="4" fill="#e0e0e0" stroke="#bdbdbd"/>
   <text x="846" y="456" font-size="14" fill="#8a8a8a">5  BrugerValg — do not use</text>
 
-  <rect x="832" y="494" width="196" height="32" rx="4" fill="#4caf50" stroke="#2e7d32"/>
-  <text x="846" y="516" font-size="15" font-weight="bold" fill="#ffffff">6  A (Modbus+)</text>
+  <rect x="832" y="494" width="196" height="32" rx="4" fill="#ffffff" stroke="#5c6b73" stroke-width="2"/>
+  <text x="846" y="516" font-size="15" font-weight="bold" fill="#1a1a1a">6  A (Modbus+)</text>
 
-  <rect x="832" y="554" width="196" height="32" rx="4" fill="#a5d6a7" stroke="#4b8b4f"/>
-  <text x="846" y="576" font-size="15" font-weight="bold" fill="#1a1a1a">7  B (Modbus−)</text>
+  <rect x="832" y="554" width="196" height="32" rx="4" fill="#ffffff" stroke="#5c6b73" stroke-width="2"/>
+  <text x="846" y="576" font-size="15" font-weight="bold" fill="#1a1a1a">7  B (Modbus-)</text>
 
-  <rect x="832" y="614" width="196" height="32" rx="4" fill="#f5a623" stroke="#b97a10"/>
-  <text x="846" y="636" font-size="15" font-weight="bold" fill="#ffffff">8  +12 V</text>
+  <rect x="832" y="614" width="196" height="32" rx="4" fill="#ffffff" stroke="#5c6b73" stroke-width="2"/>
+  <text x="846" y="636" font-size="15" font-weight="bold" fill="#1a1a1a">8  +12 V</text>
 
-  <text x="40" y="690" font-size="17" fill="#20313b">T568B wire colours: A = green, B = green/white, GND = orange/white + orange, +12 V = brown/white + brown.</text>
+  <text x="40" y="690" font-size="17" fill="#20313b">Colours at the module plug (T568B): A = green, B = green/white, GND = orange/white + orange, +12 V = brown/white + brown.</text>
   <text x="40" y="718" font-size="17" fill="#20313b">Power: Nilan pin 8 (+12 V) → module pins 7/8 is recommended. For USB-C, leave the brown pair disconnected but keep GND.</text>
   <text x="40" y="746" font-size="17" fill="#20313b">This plug also carries the control panel. Add the new wires alongside the existing wires; do not disconnect the panel.</text>
   <text x="40" y="774" font-size="15" fill="#b00020">If the plug is full or you are unsure, stop and use a Nilan technician.</text>

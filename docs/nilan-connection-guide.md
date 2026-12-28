@@ -81,7 +81,7 @@ The CTS400 socket, the CTS602 RJ45 outlet, and the **Modbus port of the Nilan MB
 | 4 | A (Modbus+) |
 | 5 | B (Modbus−) |
 
-Nilan's own gateway cable is normally **T568A**. In Nilan's drawings that means blue = A, blue/white = B, green/white = GND. **Do not copy those colours to the module.** Use the pin numbers in this guide.2
+Nilan's own gateway cable is normally **T568A**. In Nilan's drawings that means blue = A, blue/white = B, green/white = GND. **Do not copy those colours to the module.** Use the pin numbers in this guide. **Pin numbers also rule on the Nilan side**: existing Nilan wiring, extension cables, or a technician's cable may use different colours. The colours in this guide describe the T568B wire at the **module plug** only.
 
 ---
 
@@ -89,7 +89,7 @@ Nilan's own gateway cable is normally **T568A**. In Nilan's drawings that means 
 
 ![T568A and T568B colour codes](nilan/img/nilan-t568-colour-codes.svg)
 
-The module uses **pin numbers**, not colours. Use this table for every recipe:
+The module uses **pin numbers**, not colours. Use this table for every recipe. The wire colours below are the colours at the **module plug**; the Nilan side is always wired by pin number, regardless of the colours on the existing Nilan cable.
 
 | Function | Module pin | T568B wire | T568A wire |
 |---|---|---|---|
@@ -116,14 +116,14 @@ Nilan: **4 = A, 5 = B, 1 = GND**.
 1. Cut **one** plug off a T568B patch cable. Keep the other plug for the module. Strip about 1 cm of insulation from the wires before crimping.
 2. Crimp a new plug on the cut end with this order:
 
-| Nilan plug pin | Wire |
-|---|---|
-| 1 | orange/white |
-| 2 | not connected |
-| 3 | not connected |
-| 4 | green |
-| 5 | green/white |
-| 6, 7, 8 | not connected |
+| Nilan plug pin | Module pin | Wire colour at module plug (T568B) |
+|---|---|---|
+| 1 (GND) | 1/2 | orange/white (and orange) |
+| 2 | not connected | - |
+| 3 | not connected | - |
+| 4 (A) | 6 | green |
+| 5 (B) | 3 | green/white |
+| 6, 7, 8 | not connected | - |
 
 3. Cut the unused wires short so they cannot touch anything.
 4. Plug the new end into the CTS400 socket.
@@ -131,7 +131,7 @@ Nilan: **4 = A, 5 = B, 1 = GND**.
 
 > This is **not** a standard Ethernet crossover cable. It is a custom pin mapping. A normal patch cable will not work.
 
-**T568A cable?** Use pin 1 = green/white, pin 4 = orange, pin 5 = orange/white; leave the rest unconnected.
+**T568A cable?** Use pin 1 = green/white, pin 4 = orange, pin 5 = orange/white at the Nilan end; leave the rest unconnected. The colours are determined by the wire going to the module pin; again, follow the pin numbers at the Nilan end, not the colours.
 
 **Power:** USB-C. The CTS400 Modbus socket does not provide 12 V. You must still connect the GND wire.
 
@@ -174,7 +174,7 @@ This is the 6-pin side plug, or the CN7 connector on the control board. Pin 1 is
 
 Cut one plug off a T568B patch cable. Keep the other plug in the module. Strip the ends of the wires you need.
 
-| Nilan pin | Function | Module pin | T568B wire |
+| Nilan pin | Function | Module pin | Wire colour at module plug (T568B) |
 |---|---|---|---|
 | 2 | A | 6 | green |
 | 3 | B | 3 | green/white |
@@ -216,7 +216,7 @@ Some CTS602 units use an 8-pin plug for the control panel. The Modbus wires shar
 
 Cut one plug off a T568B patch cable. Keep the other plug in the module. Strip the ends of the wires you need.
 
-| Nilan pin | Function | Module pin | T568B wire |
+| Nilan pin | Function | Module pin | Wire colour at module plug (T568B) |
 |---|---|---|---|
 | 6 | A | 6 | green |
 | 7 | B | 3 | green/white |
@@ -243,7 +243,7 @@ Some commercial units have a terminal box, and some technicians connect directly
 
 The pins are the same as Recipe C:
 
-| Nilan pin | Function | Module pin | T568B wire |
+| Nilan pin | Function | Module pin | Wire colour at module plug (T568B) |
 |---|---|---|---|
 | 2 | A (A1) | 6 | green |
 | 3 | B (B1) | 3 | green/white |
@@ -371,4 +371,4 @@ For the connector location and pin 1 on your exact model, see the unit's electri
 | CTS602 8-pin | 6 | 7 | 1 | 8 | 6 | 3 | 1/2 | 7/8 |
 | CTS602 terminal block | 2 | 3 | 6 | 1 | 6 | 3 | 1/2 | 7/8 |
 
-With a **T568B** cable: A = green, B = green/white, GND = orange/white + orange, +12 V = brown/white + brown.
+With a **T568B** cable, the colours at the module plug are: A = green, B = green/white, GND = orange/white + orange, +12 V = brown/white + brown. **On the Nilan side, always use the pin numbers above — never assume those wire colours exist on the Nilan connector.**

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" font-family="Arial, Helvetica, sans-serif">
   <rect width="1100" height="780" fill="#ffffff"/>
   <text x="40" y="52" font-size="32" font-weight="bold" fill="#1a1a1a">T568A and T568B wire colours</text>
-  <text x="40" y="84" font-size="19" fill="#52616b">The module uses RJ45 pin numbers, not colours. Identify your cable before you cut it.</text>
+  <text x="40" y="84" font-size="19" fill="#52616b">The module uses RJ45 pin numbers, not colours. Colours apply at the module plug only; on the Nilan side follow pin numbers.</text>
 
   <!-- T568A -->
   <rect x="50" y="120" width="480" height="560" rx="12" fill="#f4f8f4" stroke="#7a9a7a" stroke-width="2"/>

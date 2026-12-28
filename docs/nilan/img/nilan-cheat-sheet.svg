@@ -73,7 +73,7 @@
 
   <!-- T568B strip -->
   <rect x="30" y="450" width="1040" height="120" rx="10" fill="#f4f6f8" stroke="#c9d1d9" stroke-width="2"/>
-  <text x="54" y="482" font-size="19" font-weight="bold" fill="#1a1a1a">T568B wire colours</text>
+  <text x="54" y="482" font-size="19" font-weight="bold" fill="#1a1a1a">T568B wire colours at the module plug</text>
   <rect x="54" y="500" width="90" height="26" rx="4" fill="#4caf50" stroke="#2e7d32"/>
   <text x="99" y="519" text-anchor="middle" font-size="14" fill="#ffffff">A</text>
   <text x="160" y="519" font-size="16" fill="#1a1a1a">green</text>
@@ -86,7 +86,7 @@
   <rect x="810" y="500" width="90" height="26" rx="4" fill="#795548" stroke="#4e342e"/>
   <text x="855" y="519" text-anchor="middle" font-size="14" fill="#ffffff">+12 V</text>
   <text x="916" y="519" font-size="16" fill="#1a1a1a">brown/white + brown</text>
-  <text x="54" y="552" font-size="15" fill="#52616b">For T568A, A = orange, B = orange/white, GND = green/white + green.</text>
+  <text x="54" y="552" font-size="15" fill="#52616b">Nilan side: use the pin numbers above, not wire colours. T568A module plug: A = orange, B = orange/white, GND = green/white + green.</text>
 
   <!-- warnings -->
   <rect x="30" y="600" width="510" height="120" rx="10" fill="#fff4f4" stroke="#d32f2f" stroke-width="2"/>

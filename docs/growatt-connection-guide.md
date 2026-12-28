@@ -82,6 +82,8 @@ The first validated target is **SPH3600TL BL-UP** (SPH 3000-6000TL BL/BL-UP,
 - Pins 4 and 5 are not Modbus. Leave them unconnected.
 - The module has an onboard **120 ohm** termination resistor.
 
+> **Pin numbers rule on the Growatt side.** Wire colours in this guide are the T568B colours at the **module plug** only. Do not expect the same colours on an existing Growatt cable, extension, or field wiring; wire the Growatt end by pin number.
+
 ---
 
 ## The Growatt RJ45
@@ -137,7 +139,8 @@ table for the SPH 3000-6000TL BL-UP and SPH 4000-10000TL3 BH-UP lists:
 > The wire colour is the one that lands on the **module** pin: the module end
 > keeps the original plug. Pin 3 of the module plug is green/white, so that is
 > the wire to put in Growatt pin 1 (or pin 4 on units where B is on pin 4).
-> Pin 6 is green for A.
+> Pin 6 is green for A. **The Growatt side is wired by pin number; colours
+> there may differ if you use another cable or adapter.**
 
 3. Plug the new end into `485-1` (preferred) or `485-2`.
 4. Plug the other end into the module.
