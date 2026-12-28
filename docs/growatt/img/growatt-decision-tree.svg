@@ -16,11 +16,12 @@
   <rect x="30" y="280" width="280" height="60" rx="10" fill="#f4f6f8" stroke="#7a8a99" stroke-width="2"/>
   <text x="170" y="316" text-anchor="middle" font-size="19" font-weight="bold" fill="#1a1a1a">RS485-1 / RS485-2</text>
   <path d="M 170 340 L 170 390" fill="none" stroke="#52616b" stroke-width="2" marker-end="url(#arrow)"/>
-  <rect x="30" y="395" width="280" height="120" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <rect x="30" y="395" width="280" height="132" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
   <text x="170" y="425" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b5e20">SPH 3-6 kW / SPH TL3</text>
   <text x="170" y="450" text-anchor="middle" font-size="15" fill="#2e5d2e">Pin 1 = B, pin 2 = GND, pin 5 = A</text>
-  <text x="170" y="474" text-anchor="middle" font-size="15" fill="#2e5d2e">Set RS485 to VPP</text>
-  <text x="170" y="498" text-anchor="middle" font-size="15" fill="#2e5d2e">USB-C power</text>
+  <text x="170" y="471" text-anchor="middle" font-size="13" fill="#2e5d2e">Some units: pin 4 = B instead of pin 1</text>
+  <text x="170" y="494" text-anchor="middle" font-size="15" fill="#2e5d2e">Set RS485 to VPP</text>
+  <text x="170" y="516" text-anchor="middle" font-size="15" fill="#2e5d2e">USB-C power</text>
 
   <!-- MIN/MOD/MID -->
   <path d="M 550 180 C 550 220, 550 240, 550 280" fill="none" stroke="#52616b" stroke-width="2" marker-end="url(#arrow)"/>

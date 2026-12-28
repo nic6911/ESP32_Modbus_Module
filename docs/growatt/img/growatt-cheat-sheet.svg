@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" font-family="Arial, Helvetica, sans-serif">
-  <rect width="1100" height="640" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 690" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1100" height="690" fill="#ffffff"/>
   <text x="40" y="52" font-size="32" font-weight="bold" fill="#1a1a1a">Growatt quick-reference card</text>
   <text x="40" y="84" font-size="18" fill="#52616b">Rev2 module - RS485 - SPH / SPA and SPH TL3</text>
 
@@ -56,4 +56,7 @@
   <text x="584" y="556" font-size="16" fill="#2e5d2e">Growatt 1 B -> module 3 B</text>
   <text x="584" y="580" font-size="16" fill="#2e5d2e">Growatt 5 A -> module 6 A</text>
   <text x="584" y="604" font-size="16" fill="#2e5d2e">Growatt 2 GND -> module 1/2 GND</text>
+
+  <rect x="30" y="626" width="1040" height="42" rx="8" fill="#fff8e1" stroke="#b28704" stroke-width="2"/>
+  <text x="50" y="653" font-size="16" fill="#6b5600"><tspan font-weight="bold">No communication?</tspan> Some SPH units use pin 4 = B instead of pin 1. Keep A on pin 5 and GND on pin 2.</text>
 </svg>

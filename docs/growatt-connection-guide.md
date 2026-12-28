@@ -24,7 +24,8 @@ The first validated target is **SPH3600TL BL-UP** (SPH 3000-6000TL BL/BL-UP,
 1. Set the inverter RS485 menu to **VPP**.
 2. Use `485-1` if it is free; use `485-2` only if the battery BMS does not
    already use it.
-3. Wire Growatt pin 1 (B), pin 2 (GND), pin 5 (A) to the module.
+3. Wire Growatt pin 1 (B), pin 2 (GND), pin 5 (A) to the module. If there is no
+   response, some SPH units use pin 4 for B instead of pin 1.
 4. Power the module from USB-C.
 5. Flash `growatt_sph_auto.yaml` for Rev1 or Rev2.
 6. Install the Growatt Inverter integration and let Home Assistant discover it.
@@ -85,23 +86,34 @@ The first validated target is **SPH3600TL BL-UP** (SPH 3000-6000TL BL/BL-UP,
 
 ## The Growatt RJ45
 
-For **SPH 3-6 kW / SPH TL3**, the `485-1` and `485-2` ports use:
+For **SPH 3-6 kW / SPH TL3**, use `485-1` or `485-2`. The manufacturer pin
+table for the SPH 3000-6000TL BL-UP and SPH 4000-10000TL3 BH-UP lists:
 
 | Growatt pin | Function |
 |---|---|
 | 1 | RS485 B |
 | 2 | GND |
 | 3 | not used |
-| 4 | not used |
+| 4 | not used on the standard pinout; **some units use pin 4 for B** (see note) |
 | 5 | RS485 A |
-| 6 | not used |
+| 6 | GND (optional; pin 2 is enough) |
 | 7 | not used |
 | 8 | not used |
 
-> Some older SPH3600 reports mention pins 4/5 instead of 1/5. The manufacturer
-> table for the SPH 3000-6000TL BL-UP says **1 = B, 5 = A**. Verify against the
-> exact unit. If there is no communication, swap A/B first, then check the
-> older 4/5 pinout.
+> **Check pins 1 vs 4 for B.** The official SPH manual says **pin 1 = B,
+> pin 2 = GND, pin 5 = A** for 485-1/485-2. However, some SPH units/revisions
+> expose RS485 B on **pin 4** instead of (or in addition to) pin 1, with
+> **pin 5 = A** and **pin 2 = GND**. SolarAssistant's SPH notes also say to try
+> pins 4 and 5 if pins 1 and 5 give no response, and users have reported B on
+> pin 4 with A on pin 5.
+>
+> **If wiring 1/2/5 gives no response, try B on pin 4 with A on pin 5 and GND
+> on pin 2 before assuming a fault.** Verify the GND pin in your unit's manual
+> or port label. Do not guess pin 7 as GND unless your manual says so.
+>
+> **SPH TL3 `485-3`:** prefer `485-1`/`485-2` (pins 1/2/5 above). If you must use
+> `485-3`, its pinout differs: SolarAssistant lists pin 3 = A and pin 4 = B.
+> Verify GND and the pinout in the Growatt manual for your exact model.
 
 ---
 
@@ -114,18 +126,28 @@ For **SPH 3-6 kW / SPH TL3**, the `485-1` and `485-2` ports use:
 1. Cut **one** plug off a T568B patch cable. Keep the other plug for the module.
 2. Crimp a new plug on the cut end with only these wires:
 
-| Growatt plug pin | Wire | Module pin |
+| Growatt plug pin | Wire (T568B) | Module pin |
 |---|---|---|
 | 1 - B | green/white | 3 - B |
-| 2 - GND | orange/white or orange | 1/2 - GND |
+| 2 - GND | orange/white or orange | 1 or 2 - GND |
 | 5 - A | green | 6 - A |
-| 3, 4, 6, 7, 8 | cut short and insulate | not connected |
+| 4 - B (alternate on some SPH units) | green/white | 3 - B |
+| 3, 6, 7, 8 | cut short and insulate | not connected |
+
+> The wire colour is the one that lands on the **module** pin: the module end
+> keeps the original plug. Pin 3 of the module plug is green/white, so that is
+> the wire to put in Growatt pin 1 (or pin 4 on units where B is on pin 4).
+> Pin 6 is green for A.
 
 3. Plug the new end into `485-1` (preferred) or `485-2`.
 4. Plug the other end into the module.
 5. Power the module with USB-C.
 
 > This is **not** a standard Ethernet cable. A normal patch cable will not work.
+
+**No communication?** Try moving the B wire from Growatt pin 1 to **pin 4**
+(keep A on pin 5 and GND on pin 2). Some SPH units use pin 4 for RS485 B. Also
+verify the pinout on your unit's port label or manual.
 
 **T568A cable?** Use the T568A colours instead; follow the pin numbers, not the
 colours.
@@ -162,8 +184,9 @@ manual before making a cable.
 
 | Family | Port | Pins | Notes |
 |---|---|---|---|
-| SPH 3000-6000TL BL/BL-UP | RS485-1/2 | 1 B, 2 GND, 5 A | VPP mode; preferred 485-1 |
-| SPH 4000-10000TL3 BH-UP | RS485-1/2 | 1 B, 2 GND, 5 A | VPP mode; 3-phase profile |
+| SPH 3000-6000TL BL/BL-UP | RS485-1/2 | 1 B, 2 GND, 5 A | VPP mode; some units use 4 B; preferred 485-1 |
+| SPH 4000-10000TL3 BH-UP | RS485-1/2 | 1 B, 2 GND, 5 A | VPP mode; some units use 4 B; 3-phase profile |
+| SPH TL3 (485-3 port) | RS485-3 | 3 A, 4 B (verify GND) | Different pinout; prefer 485-1/485-2 |
 | SPA 3-6 kW / SPA TL3 | RS485-1/2 | 1 B, 2 GND, 5 A | AC-coupled storage; verify profile |
 | MIN / MOD / MID TL-X/TL3 | SYS COM/RS485 | 3 A, 4 B (verify GND) | Different register map |
 | MIC | RS485 | verify | Different register map |
@@ -205,7 +228,7 @@ The YAML uses:
 
 | Symptom | Check |
 |---|---|
-| No controller detected | VPP mode, address 1, 9600 8N1, 485-1/485-2, A/B polarity |
+| No controller detected | VPP mode, address 1, 9600 8N1, 485-1/485-2, A/B polarity, and **B on pin 1 or pin 4** (some SPH units use pin 4 for B) |
 | Some values zero | Register map/firmware difference; run the dump action |
 | Battery values missing | Battery/BMS may not expose them; check the battery connection |
 | Writes revert | Some firmware requires atomic block writes; Growatt AI mode can also override settings |
@@ -220,7 +243,15 @@ The YAML uses:
 
 ## Sources
 
-- Growatt SPH 3000-6000TL BL-UP installation manual
+- Growatt SPH 3000-6000TL BL-UP installation/user manual — pin table for
+  485-1/485-2: pin 1 RS485B, pin 2 GND, pin 5 RS485A
+  <https://en.growatt.com/upload/file/SPH_3000-6000TL_BL-UP_User_Manual_EN_202512.pdf>
+- Growatt SPH 4000-10000TL3 BH-UP user manual — 485-1/485-2 pin table
 - Growatt Modbus RTU Protocol V1.20 / V1.39
 - Growatt VPP Communication Protocol V2.01+
-- SolarAssistant / GridZeno SPH port notes (cross-check only)
+- SolarAssistant SPH RS485 notes — alternates pins 4/5 for some SPH units:
+  <https://solar-assistant.io/help/inverters/growatt/SPH6000TL/rs485>
+- SolarAssistant SPH TL3 BH-UP RS485 notes — 485-3 pins 3/4:
+  <https://solar-assistant.io/help/inverters/growatt/SPH-TL3-BH-UP/rs485>
+- Field reports: some SPH units have A = pin 5 and B = pin 4 (verify against
+  the unit manual)
