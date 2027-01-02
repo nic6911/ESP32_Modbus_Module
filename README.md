@@ -66,7 +66,7 @@ integration. It is already configured for the Rev2 flow-control pin (`GPIO3`).
    is required.
 
 Component documentation and all YAML options:
-**[Wavin AHC9000 V4 setup](https://github.com/heinekmadsen/esphome_components/blob/main/components/wavinahc9000v4/README.md)**
+**[Wavin AHC9000 V4 setup](https://github.com/nic6911/esphome_components/blob/main/components/wavinahc9000v4/README.md)**
 
 ## Wavin Sentio automatic rooms
 
@@ -80,7 +80,7 @@ same Home Assistant integration. Install the
 after flashing.
 
 Component documentation and YAML options:
-**[Wavin Sentio V2 setup](https://github.com/heinekmadsen/esphome_components/blob/main/components/sentiov2/README.md)**
+**[Wavin Sentio V2 setup](https://github.com/nic6911/esphome_components/blob/main/components/sentiov2/README.md)**
 
 ## Nilan ventilation automatic detection
 
@@ -125,7 +125,7 @@ topology/values/status for the companion integration. Install the
 **[Growatt Inverter integration](https://github.com/nic6911/ha-growatt-inverter)**.
 
 Component documentation:
-**[auto_growatt setup](https://github.com/heinekmadsen/esphome_components/blob/main/components/auto_growatt/README.md)**
+**[auto_growatt setup](https://github.com/nic6911/esphome_components/blob/main/components/auto_growatt/README.md)**
 
 ## Connecting the Module
 

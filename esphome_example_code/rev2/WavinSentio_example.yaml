@@ -4,7 +4,7 @@
 #                                                                                      #   
 #        Code developed by : Mogens Groth Nicolaisen                                   #
 #                                                                                      #
-# https://github.com/nic6911/esphome_components/tree/main/components/sentio            #    
+# https://github.com/nic6911/esphome_components/tree/main/deprecated/sentio            #    
 #                                                                                      #
 # Hardware by : Mogens Groth Nicolaisen https://github.com/nic6911/ESP32_Modus_Module  #                                                                                       
 #                                                                                      #
@@ -102,23 +102,23 @@ modbus_controller:
 # Uncomment the active channels on your Wavin Sentio
 packages:
   remote_package:
-    url: https://github.com/heinekmadsen/esphome_components
+    url: https://github.com/nic6911/esphome_components
     ref: main
     files: 
-      - components/sentio/configs/basic.yaml # REQUIRED FOR WAVIN SENTIO
-      - components/sentio/configs/channel_01.yaml
-      - components/sentio/configs/channel_02.yaml
-      - components/sentio/configs/channel_03.yaml
-      - components/sentio/configs/channel_04.yaml
-      - components/sentio/configs/channel_05.yaml
-      - components/sentio/configs/channel_06.yaml
-      - components/sentio/configs/channel_07.yaml
-      - components/sentio/configs/channel_08.yaml
-      - components/sentio/configs/channel_09.yaml
-      #- components/sentio/configs/channel_10.yaml #If you have combined channels you need to comment one out like I have here where my channel 9+10 has only 1 thermostat
-      - components/sentio/configs/channel_11.yaml
-      #- components/sentio/configs/channel_12.yaml
-      #- components/sentio/configs/channel_13.yaml
-      #- components/sentio/configs/channel_14.yaml
-      #- components/sentio/configs/channel_15.yaml
-      #- components/sentio/configs/channel_16.yaml
+      - deprecated/sentio/configs/basic.yaml # REQUIRED FOR WAVIN SENTIO
+      - deprecated/sentio/configs/channel_01.yaml
+      - deprecated/sentio/configs/channel_02.yaml
+      - deprecated/sentio/configs/channel_03.yaml
+      - deprecated/sentio/configs/channel_04.yaml
+      - deprecated/sentio/configs/channel_05.yaml
+      - deprecated/sentio/configs/channel_06.yaml
+      - deprecated/sentio/configs/channel_07.yaml
+      - deprecated/sentio/configs/channel_08.yaml
+      - deprecated/sentio/configs/channel_09.yaml
+      #- deprecated/sentio/configs/channel_10.yaml #If you have combined channels you need to comment one out like I have here where my channel 9+10 has only 1 thermostat
+      - deprecated/sentio/configs/channel_11.yaml
+      #- deprecated/sentio/configs/channel_12.yaml
+      #- deprecated/sentio/configs/channel_13.yaml
+      #- deprecated/sentio/configs/channel_14.yaml
+      #- deprecated/sentio/configs/channel_15.yaml
+      #- deprecated/sentio/configs/channel_16.yaml

@@ -4,7 +4,7 @@
 #                                                                                      #   
 #        Code developed by : Heine Koldbro Madsen and Samuel Sieb 2021                 #
 #                                                                                      #
-#           https://github.com/heinekmadsen/esphome_wavinahc9000v3/tree/main           #    
+#           https://github.com/nic6911/esphome_components/tree/main/deprecated        #
 #                                                                                      #
 # Hardware by : Mogens Groth Nicolaisen https://github.com/nic6911/Wavin-AHC-9000-mqtt #
 #                                                                                      #
@@ -20,7 +20,10 @@ esp32:
     type: esp-idf
 
 external_components:
-  - source: github://nic6911/esphome_components@feature/timingfixes
+  - source:
+      type: git
+      url: https://github.com/nic6911/esphome_components
+      path: deprecated
     components: [wavinahc9000v3]
     refresh: 0s
 

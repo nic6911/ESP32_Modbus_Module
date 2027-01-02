@@ -4,8 +4,8 @@
 #                                                                                      #   
 #        Code developed by : Heine Koldbro Madsen and Samuel Sieb 2021                 #
 #                                                                                      #
-# https://github.com/heinekmadsen/esphome_components/tree/main/components/wavinAhc9000 #    
-#                                                                                      #
+# https://github.com/nic6911/esphome_components/tree/main/deprecated/wavinAhc9000 #    
+# https://github.com/nic6911/esphome_components/tree/main/deprecated/wavinahc9000     #
 # Hardware by : Mogens Groth Nicolaisen https://github.com/nic6911/Wavin-AHC-9000-mqtt #
 #                                                                                      #
 ########################################################################################
@@ -95,7 +95,11 @@ uart:
   stop_bits: 1
   
 external_components:
-  - source: github://heinekmadsen/esphome_components
+  - source:
+      type: git
+      url: https://github.com/nic6911/esphome_components
+      path: deprecated
+    components: [wavinAhc9000]
     refresh: 0s
 
 # Temporary fix for modbus component error in ESPHome 2021.10.0

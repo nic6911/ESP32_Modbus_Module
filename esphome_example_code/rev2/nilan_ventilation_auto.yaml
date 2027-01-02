@@ -22,7 +22,7 @@ logger:
 external_components:
   - source:
       type: git
-      url: https://github.com/heinekmadsen/esphome_components
+      url: https://github.com/nic6911/esphome_components
       path: components
     components: [auto_nilan]
     refresh: 0s

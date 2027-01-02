@@ -2,7 +2,7 @@
 # ESP32 Modbus Module Rev2 (RS-485 direction pin GPIO3)
 #
 # Firmware docs:
-# https://github.com/heinekmadsen/esphome_components/blob/main/components/auto_growatt/README.md
+# https://github.com/nic6911/esphome_components/blob/main/components/auto_growatt/README.md
 # Integration:
 # https://github.com/nic6911/ha-growatt-inverter
 # Wiring:
@@ -24,7 +24,7 @@ logger:
 external_components:
   - source:
       type: git
-      url: https://github.com/heinekmadsen/esphome_components
+      url: https://github.com/nic6911/esphome_components
       path: components
     components: [auto_growatt]
     refresh: 0s
